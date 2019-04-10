@@ -1,7 +1,7 @@
 
 ### Academy Year
   - Default value : current year + '-' + next year
-  - Code: 2019 (first 4 digit of A.Y - Read only)
+  - Code: 2019 (first 4 digit of A.Y, Application Year - Read only)
   - Read only except Admin
   - Ex) 2019-2020, 2020-2021 
   
