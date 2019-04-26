@@ -30,7 +30,7 @@
 
 # Version 2.0
 ### Develop
-- ~ June, 19(Sat)
+- ~ June, 22(Sat)
 ### Deploy to Test server
 - June, 21(Fri)
 ### Test
