@@ -37,4 +37,4 @@ class AttendanceSheet(models.Model):
 from . import attendance_sheet # use your model file name
 ```
 ## References
-- [ORM API - Creating Models](https://www.odoo.com/documentation/11.0/reference/orm.html#creating-models)
+- [Odoo 11 ORM API - Creating Models](https://www.odoo.com/documentation/11.0/reference/orm.html#creating-models)
