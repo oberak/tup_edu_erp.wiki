@@ -1,6 +1,6 @@
 ## Add depends if needed
 - Add depends in <code>\_\_manifest\_\_.py</code>
-```python
+```Python
 'depends': ['base', 'education_core'], # use depends module name
 ```
 
@@ -11,7 +11,7 @@
 - Under 'models/<code>education_core</code>' # use depends module name
 - Example: /models/education_core/education_application.py
 
-```python
+```Python
 # -*- coding: utf-8 -*-
 
 from odoo import fields, models, _, api
