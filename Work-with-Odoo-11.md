@@ -1,6 +1,7 @@
 # Work with Odoo 11 on Educational ERP for TUP
 
 ## Models
+- [[Inherit model]]
 
 ## Controllers
 
