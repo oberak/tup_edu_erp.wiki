@@ -2,8 +2,8 @@
 
 ## Models
 - [[Create new model]]
-- [[Define fields]]
 - [[Inherit model]]
+- [[Define fields]]
 - [[Override model methods]]
 - [[api.onchange]]
 
