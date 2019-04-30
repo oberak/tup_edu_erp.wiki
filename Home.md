@@ -8,4 +8,4 @@ Welcome to the Educational ERP for TUP wiki!
 
 [[Setting for VS Code]]
 
-[[Work with Odoo 11]]
+[[Working with Odoo 11]]
