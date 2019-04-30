@@ -1,4 +1,4 @@
-# Work with Odoo 11 on Educational ERP for TUP
+# Workng with Odoo 11 on Educational ERP for TUP
 
 ## Models
 - [[Create new model]]
