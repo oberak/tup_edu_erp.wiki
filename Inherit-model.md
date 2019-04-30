@@ -45,3 +45,6 @@ from . import education_application # use model file name
 ```Python
 from . import education_core  # use folder name
 ```
+
+## References
+- [ORM Manual](https://www.odoo.com/documentation/11.0/reference/orm.html#reference-orm-inheritance)
