@@ -47,4 +47,4 @@ from . import education_core  # use folder name
 ```
 
 ## References
-- [ORM Manual](https://www.odoo.com/documentation/11.0/reference/orm.html#reference-orm-inheritance)
+- [ORM API - Inheritance and extension](https://www.odoo.com/documentation/11.0/reference/orm.html#reference-orm-inheritance)
