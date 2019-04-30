@@ -36,4 +36,5 @@ class AttendanceSheet(models.Model):
 ```Python
 from . import attendance_sheet # use your model file name
 ```
-
+## References
+- [ORM Manual](https://www.odoo.com/documentation/11.0/reference/orm.html)
