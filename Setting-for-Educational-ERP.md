@@ -1,3 +1,9 @@
+### Install modules
+- Educational ERP for TUP
+
+## Setting
+### Change currency
+
 ### Enable Sign up for Odoo
 - Settings > General Settings > Users > Customer Account
   - Free sign up(B2C)
