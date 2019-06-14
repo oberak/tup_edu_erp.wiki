@@ -12,11 +12,18 @@
 
 ## Setting
 ### Change currency
+- Settings > General Settings > Invoicing > Currencies
+  * Select 'Multi-Currencies' >> Click 'Activate other currencies'
+  * Active 'MMK'
+  * Main Currency >> Change 'Currency'
+  * Click 'Activate other currencies' >> Deactivate 'ERU' & 'USD'
+  * Unselect 'Multi-Currencies'
 
 ### Enable Sign up for Odoo
 - Settings > General Settings > Users > Customer Account
-  - Free sign up(B2C)
-
+  * Select 'Free sign up(B2C)'
+  * Click 'Default Access Right' >> [Edit] >> Select 'Student' >> [Save]
+  
 ### Email Setting for Odoo
 - Activate the developer mode
 - Settings > Technical > Email > Outgoing Mail Servers
