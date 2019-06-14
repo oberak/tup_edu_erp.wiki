@@ -1,5 +1,14 @@
 ### Install modules
-- Educational ERP for TUP
+- For ERP
+  * Educational ERP for TUP
+  * Educational Announcement (Optional)
+  * Educational Hostel Management (Optional)
+  * Attendances (Optional)
+- For Portal
+  * Website Builder
+  * Blogs
+  * Forums (Optional)
+  * Online Events (Optional)
 
 ## Setting
 ### Change currency
