@@ -4,8 +4,9 @@
   * Educational Announcement (Optional)
   * Educational Hostel Management (Optional)
   * Attendances (Optional)
-  * For mobile: Web Responsive or Community Mobile Backend Theme
   * Odoo Debranding
+  * For mobile: Web Responsive or Community Mobile Backend Theme
+
 - For Portal
   * Website Builder
   * Blogs
